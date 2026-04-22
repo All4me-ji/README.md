@@ -1,0 +1,157 @@
+body {
+    background-color: #f5576c; /* Couleur de fond principale */
+    font-family: "Segoe UI", sans-serif; /* Police moderne */
+    display: flex; /* Centrage avec Flexbox */
+    justify-content: center; /* Centre horizontalement */
+    align-items: center; /* Centre verticalement */
+    height: 100vh; /* Prend toute la hauteur de l'écran */
+}
+
+#interface, #block {
+    background: rgba(255, 255, 255, 0.95); /* Fond blanc semi-transparent */
+    padding: 25px; /* Espace interne */
+    border-radius: 20px; /* Coins arrondis */
+    width: 360px; /* Largeur fixe */
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2); /* Ombre pour effet*/
+    text-align: center; /* Centre le contenu */
+}
+
+h1 {
+    font-size: 1.6rem; /* Taille du texte */
+    margin-bottom: 20px; /* Espace en dessous */
+    color: #333; /* Couleur du texte */
+}
+
+input {
+    width: 90%; /* Largeur */
+    padding: 12px; /* Espace interne */
+    margin: 8px 0; /* Espacement vertical */
+    border-radius: 10px; /* Coins arrondis */
+    border: 1px solid #ccc; /* Bordure légère */
+    transition: 0.3s; /* Animation douce */
+}
+
+input:focus {
+    border-color: #667eea; /* Bordure colorée */
+    box-shadow: 0 0 8px rgba(102,126,234,0.5); /* Effet glow */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer; /* Curseur cliquable */
+    font-weight: bold;
+    background: linear-gradient(135deg, #333, #e60000); /* Dégradé */
+    color: white;
+    transition: 0.3s; /* Animation */
+}
+
+button:hover {
+    background: #e2524a;
+    transform: scale(1.05); /* Effet zoom */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#btnajout {
+    background: linear-gradient(135deg, #333, #e60000);
+}
+
+#btnajout:hover {
+    background: #e2524a;
+}
+
+#logout {
+    background: linear-gradient(135deg, #333, #e60000);
+}
+
+#logout:hover {
+    background: #e2524a;
+}
+
+#welcome {
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #444;
+}
+
+#filtres {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: #fc93a1; /* Fond coloré */
+    color: white;
+    max-height: 250px; /* Limite hauteur */
+    overflow-y: auto; /* Scroll si dépasse */
+}
+
+#liste {
+    list-style: none; /* Supprime les puces */
+    margin-top: 10px;
+}
+
+li {
+    background: white;
+    color: #333;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex; /* Alignement horizontal */
+    justify-content: space-between; /* Espace entre contenu et boutons */
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    animation: fadeIn 0.3s ease; /* Animation apparition */
+}
+
+li:hover {
+    transform: scale(1.02); /* Léger zoom */
+}
+
+li button {
+    padding: 5px 8px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+#stats {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Départ légèrement en bas */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Position normale */
+    }
+}
+
+.dark {
+    background: #121212; /* Fond sombre */
+    color: white;
+}
+
+.dark #interface,
+.dark #block {
+    background: #1e1e1e; /* Fond des blocs */
+}
+
+.dark input {
+    background: #2c2c2c; /* Fond sombre */
+    color: white; /* Texte clair pour contraste */
+    border: 1px solid #555; /* Bordure discrète */
+}
+
+.dark li {
+    background: #2c2c2c; /* Même fond que les inputs pour cohérence */
+    color: white; /* Texte visible */
+}
+
+.dark #filtres {
+    background: #333; /* Fond un peu plus clair pour différencier */
+}

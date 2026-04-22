@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ma Todo List</title>
+    <script src="index.js" defer></script>  <!--Fichier JavaScript chargé après le HTML-->
+    <link rel="stylesheet" href="index.css">    <!--Feuille de style CSS-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!--Bibliothèque d'icônes de Font Awesome-->
+</head>
+
+<body>
+    <div id="interface"> <!--Conteneur pour la page d'authentification-->
+        <button id="darkMode"> <!--Bouton mode sombre/clair-->
+            <i class="fa-solid fa-cloud-moon" style="color: rgb(177, 151, 252);"></i> <!--Icone pour acctiver le mode sombre/clair-->
+        </button>
+        
+        <h1>Connexion / Inscription</h1> <!--Titre de la première page-->
+
+        <input type="text" id="username" placeholder="Nom d'utilisateur"> <!--Champ de saisie pour le nom d'utilisateur-->
+        <input type="text" id="email" placeholder="Email"> <!--Champ de saisie pour l'email-->
+        <input type="password" id="password" placeholder="Mot de passe"> <!--Champ de saisie pour le mot de passe-->
+        
+        <br>
+        
+        <button id="login">Se connecter</button> <!--Bouton pour se connecter-->    
+        <button id="register">S'inscrire</button> <!--Bouton pour s'inscrire--> 
+    </div>
+
+    <div id="block"> <!--Conteneur principal pour la gestion des tâches-->
+        <h1>Gestionnaire des tâches</h1> <!--Titre de la deuxième page-->
+       
+        <p id="welcome"></p> <!--Paragraphe pour afficher un message de bienvenue à l'utilisateur-->
+        <button id="logout">Se déconnecter</button> <!--Bouton pour se déconnecter-->
+        
+        <br><br>       
+        
+        <input type="text"  id="ajout" placeholder="Ajouter une tâche"> <!--Champ de saisie pour le nom de la tâche-->
+        <input type="text" id="info" placeholder="Info supplémentaire"> <!--Champ de saisie pour des informations supplémentaires sur la tâche-->
+        <button  id="btnajout"><i class="fa-solid fa-circle-plus"></i></button>  <!--Bouton pour ajouter une tâche-->
+
+       <div id="filtres"> <!--Conteneur secondaire pour la gestion des tâches-->
+            <h3>Mes tâches</h3> <!--Titre-->
+
+            <input type="text" id="search" placeholder="Rechercher une tâche"> <!--Champ de saisie pour la recherche-->
+            <button id="btnSearch"> <!--Bouton pour lancer la recherche-->
+                <i class="fa-solid fa-magnifying-glass" style="color: rgb(177, 151, 252);"></i> <!--Icone pour la recherche-->
+            </button>
+            <ul id="liste"></ul> <!--Liste pour les tâches-->
+            <p id="stats"></p> <!--Fonctions des tâches-->
+
+            <p id="lastAdded"></p> <!--Paragraphe montrant ce qui a été dernièrement ajouté-->
+            <p id="lastDeleted"></p> <!--Paragraphe montrant ce qui a été dernièrement effacé-->
+       </div>
+    
+    </div>  <!--Fin du conteneur principal-->
+</body>
+
+</html>
